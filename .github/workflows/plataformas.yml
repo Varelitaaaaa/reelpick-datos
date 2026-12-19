@@ -29,8 +29,8 @@ jobs:
         run: python3 -u scripts/plataformas.py
       - name: Guardar
         run: |
-          git config user.name "pickflix-bot"
-          git config user.email "pickflix-bot@users.noreply.github.com"
+          git config user.name "reelpick-bot"
+          git config user.email "reelpick-bot@users.noreply.github.com"
           git add www/data/catalogo.json scripts/cache/sa_estado.json scripts/cache/sa_catalogo.json
           git diff --cached --quiet && exit 0
           git commit -m "Plataformas $(date +%F)"

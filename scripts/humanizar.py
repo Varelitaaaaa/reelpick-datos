@@ -1,4 +1,4 @@
-"""Pickflix · da voz a las preguntas automáticas de Wikidata.
+"""Reelpick · da voz a las preguntas automáticas de Wikidata.
 Cada plantilla tiene varias formas de decirse; la elección depende del texto (estable entre ejecuciones),
 así no se repite la misma frase en todas las pelis. Uso suelto: python scripts/humanizar.py www/data/quiz_auto.json
 """

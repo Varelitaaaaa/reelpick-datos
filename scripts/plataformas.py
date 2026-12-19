@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pickflix · catálogo de plataformas de España con la Streaming Availability API v4 (RapidAPI).
+"""Reelpick · catálogo de plataformas de España con la Streaming Availability API v4 (RapidAPI).
 
 Necesita SA_KEY (sin ella avisa y sale sin tocar nada). SA_MAX_REQ limita las peticiones por ejecución (900).
 Fase 1: recorrido completo (películas y series) por tandas, reanudable con scripts/cache/sa_estado.json.
@@ -86,7 +86,7 @@ class Api:
         self.left -= 1
         q = urllib.parse.urlencode({k: v for k, v in params.items() if v is not None})
         req = urllib.request.Request(f"{BASE}{path}?{q}", headers={
-            "X-RapidAPI-Key": self.key, "X-RapidAPI-Host": HOST, "User-Agent": "PickflixPlataformas/1.0"})
+            "X-RapidAPI-Key": self.key, "X-RapidAPI-Host": HOST, "User-Agent": "ReelpickPlataformas/1.0"})
         try:
             with urllib.request.urlopen(req, timeout=60) as r: return json.load(r)
         except urllib.error.HTTPError as e:

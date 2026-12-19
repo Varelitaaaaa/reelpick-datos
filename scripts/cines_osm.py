@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pickflix · cines de toda España desde OpenStreetMap (Overpass). Datos © OpenStreetMap contributors, ODbL.
+"""Reelpick · cines de toda España desde OpenStreetMap (Overpass). Datos © OpenStreetMap contributors, ODbL.
 
 Regenera www/data/cines.json fusionando con los cines que ya había (no se pierde ninguno).
 Formato: {"actualizado","fuente","provincias": {provincia: [{n, m, t, web?, lat?, lon?}]}}
@@ -10,7 +10,7 @@ import json, os, re, sys, time, datetime, unicodedata, urllib.request, urllib.pa
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "www/data/cines.json")
 URLS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
-UA = "PickflixCines/1.0 (https://github.com/Varelitaaaaa/pickflix-datos)"
+UA = "ReelpickCines/1.0 (https://github.com/Varelitaaaaa/reelpick-datos)"
 
 QUERY = """[out:json][timeout:600];
 area["ISO3166-1"="ES"][admin_level=2]->.es;

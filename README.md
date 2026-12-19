@@ -1,7 +1,7 @@
-# pickflix-datos
+# reelpick-datos
 
-Datos públicos de la app Pickflix (qué peli o serie ver en grupo, España). La app descarga los JSON de
-`https://raw.githubusercontent.com/Varelitaaaaa/pickflix-datos/main/www/data/<archivo>`.
+Datos públicos de la app Reelpick (qué peli o serie ver en grupo, España). La app descarga los JSON de
+`https://raw.githubusercontent.com/Varelitaaaaa/reelpick-datos/main/www/data/<archivo>`.
 
 ## Qué hay (`www/data/`)
 
@@ -10,8 +10,8 @@ Datos públicos de la app Pickflix (qué peli o serie ver en grupo, España). La
 | `catalogo.json` | Películas y series con plataformas de España | Items curados a mano + Streaming Availability API (`scripts/plataformas.py`) | Diario |
 | `cines.json` | Cines por provincia (52) | OpenStreetMap (`scripts/cines_osm.py`) fusionado con los cines ya existentes | Lunes |
 | `quiz_auto.json` | Quizzes por película y banco cinéfilo | Wikidata (`scripts/wikidata_quiz.py`) | Diario |
-| `quiz.json`, `sesiones.json`, `votos.json` | Datos propios de la app | Pickflix | A mano |
-| `cines_a_revisar.json` | Cines marcados por los jugadores | Supabase de Pickflix | Diario |
+| `quiz.json`, `sesiones.json`, `votos.json` | Datos propios de la app | Reelpick | A mano |
+| `cines_a_revisar.json` | Cines marcados por los jugadores | Supabase de Reelpick | Diario |
 
 Los workflows están en `.github/workflows/` y también se pueden lanzar a mano (Actions > Run workflow).
 Los items del catálogo con id `cN` son curados y nunca se borran; los demás llevan el id de la API.
